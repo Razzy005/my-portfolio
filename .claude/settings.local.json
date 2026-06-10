@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm_config_cache=/tmp/npm-cache npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install framer-motion --save)",
+      "Bash(npm_config_cache=/tmp/npm-cache npx tsc *)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm run dev)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Skill(run)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install playwright --prefix /tmp/pw-test)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install lenis @splinetool/react-spline gsap)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm run build)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install three)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install -D @types/three)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/_next/static/chunks/components_1yg_614._.js -o /dev/null -w \"components chunk: %{http_code}\\\\n\")",
+      "Bash(curl -s http://localhost:3000/ -o /dev/null -w \"page: %{http_code}\\\\n\")",
+      "Bash(curl -s http://localhost:3002/ -o /dev/null -w \"port 3002: %{http_code}\\\\n\")",
+      "Bash(curl -s http://localhost:3000/ -o /tmp/page.html -w \"%{http_code}\")",
+      "Bash(curl -s http://localhost:3000/ -o /tmp/p.html -w \"%{http_code}\\\\n\")"
+    ]
+  }
+}
